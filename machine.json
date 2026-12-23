@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sdk": "1.5",
+  "sdk": "^2.0",
   "kind": "synth",
   "description": "Halcyon: soft, near-pure ambient tones that swell, drift and shimmer"
 }
